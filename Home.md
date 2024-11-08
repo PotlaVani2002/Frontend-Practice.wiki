@@ -1,8 +1,5 @@
-# Welcome to the Frontend-Practice wiki!
 FRONTEND-PRACTICE
-## Ecommerce-Website
-### index.html
-### style.css
+[Ecommerce-Website](https://potlavani2002.github.io/Frontend-Practice/Ecommerce-website/index.html)
 ## Icons
 ## Blog
 ## Fruits-vegetables
